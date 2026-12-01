@@ -1,4 +1,4 @@
-FROM python:3.12
+FROM python:3.14
 
 ENV USER=calitp
 RUN useradd --create-home --shell /bin/bash $USER
