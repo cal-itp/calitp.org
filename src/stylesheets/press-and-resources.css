@@ -13,13 +13,6 @@
   max-width: 100%;
 }
 
-@media (min-width: 992px) {
-  .press-release img.agency-logo {
-    display: inline;
-    padding: 20px 0;
-  }
-}
-
 .press-release figcaption p {
   font-size: var(--text-s);
   /* TODO: Revisit use of faux italics with Space Grotesk */

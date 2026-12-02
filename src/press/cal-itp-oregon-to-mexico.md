@@ -9,9 +9,11 @@ tags:
 outlet: "Cal-ITP"
 ---
 
-<img class="agency-logo" src="/images/agency-logo-sc-metro.png" alt="SC METRO logo">
-<img class="agency-logo" src="/images/agency-logo-yolobus.png" alt="Yolobus logo">
-<img class="agency-logo" src="/images/agency-logo-vctc.jpg" alt="VCTC logo">
+<div class="d-flex flex-column flex-lg-row align-items-center justify-content-center p-3 gap-3">
+  <img src="/images/agency-logo-sc-metro.png" alt="SC METRO logo">
+  <img src="/images/agency-logo-yolobus.png" alt="Yolobus logo">
+  <img src="/images/agency-logo-vctc.jpg" alt="VCTC logo">
+</div>
 
 _Sacramento, CA_ — Public transportation in California is more connected than ever as Santa Cruz METRO, Yolobus, and seven Ventura County transit operators launched contactless credit and debit card acceptance with support from the California Integrated Travel Project (Cal-ITP). The launches strengthen transit corridors along the entire California coast and between the Bay Area and Sacramento region.
 
