@@ -1,5 +1,6 @@
 # Words pertaining to Cal-ITP, its partners, and the work they do
 
+Aldridge
 AVL
 BEV
 Blinktag
@@ -8,6 +9,7 @@ California_ITP  # Twitter handle
 calitp.org
 CALNET
 Caltrans
+camobilitymarketplace
 CARB
 cashtag
 CCJPA
@@ -36,6 +38,7 @@ GCTD
 Gia
 Gillett
 Gougherty
+Grasty
 Greenlink
 GTFS
 Guilhem
@@ -61,6 +64,7 @@ MCC
 Metabase
 MobiMart
 MSA
+Moorpark
 mst.org
 MTA
 multimodal
@@ -87,6 +91,7 @@ Sawant
 Scharff
 Scheidt
 Sedoryk
+Simi
 Simkin
 TIRCP
 unbanked
@@ -94,8 +99,11 @@ underbanked
 USAJOBS
 Vacin
 valleycan.org
+vctc
 VCTC
 Venmo
 WETA
+yolobus
+Yolobus
 zev
 ZEV
