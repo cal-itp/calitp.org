@@ -1,5 +1,5 @@
 ---
-date: "2025-03-01T00:00:00"
+date: "2026-12-01T00:00:00"
 title: "Increasing Use of Contactless Payments by Transit Riders"
 asset: "Cal-ITP.Increasing.Contactless.Payments.by.Transit.Riders.pdf"
 last_modified_at: 2025-11-03T08:00:00-08:00
